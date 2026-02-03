@@ -1,5 +1,11 @@
 # EnergyGrid Data Aggregator
 
+<div align="center">
+  <img src="assets/proof-1.png" width="800" />
+  <img src="assets/proof-2.png" width="800" />
+  <img src="assets/proof-3.png" width="800" />
+</div>
+
 A production-grade Go client application that fetches real-time telemetry data from 500 solar inverters via an EnergyGrid API. It strictly adheres to rate limits and demonstrates robust backend engineering practices including structural logging, configuration management, and graceful shutdown.
 
 ## Features
